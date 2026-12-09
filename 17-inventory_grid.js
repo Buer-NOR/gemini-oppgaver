@@ -50,5 +50,8 @@ console.log(chestGrid);
 
 const gridRef = chestGrid;
 
+const arr1 = [1, 2];
+const arr2 = [1, 2];
+
 console.log(chestGrid === gridRef); // Denne blir true siden grindRef refererer til chestGrid. Begge refererer til samme array
-console.log([1, 2] === [1, 2]); // Selv om innholdet i arrayet er likt så refereres det til to forskjellige arrays. Så denne blir false.
+console.log(arr1 === arr2); // Selv om innholdet i arrayet er likt så refereres det til to forskjellige arrays. Så denne blir false.
