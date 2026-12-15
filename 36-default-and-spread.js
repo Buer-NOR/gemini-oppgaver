@@ -1,8 +1,8 @@
 // I denne oppgaven skal du kombinere Default Parameters og alle tre bruksområdene for Spread (...): i funksjonskall, i arrayer og i objekter (inkludert hvordan rekkefølgen avgjør når egenskaper overskrives).
 
-const calculateDamage = function (baseDamage, multiplier = 1.5, bonus = 0) {
+function calculateDamage(baseDamage, multiplier = 1.5, bonus = 0) {
   return baseDamage * multiplier + bonus;
-};
+}
 
 console.log(calculateDamage(100));
 console.log(calculateDamage(100, 2));
